@@ -1,0 +1,1 @@
+基于.net Framework4.5.2的EntityFramework6.0的MySQL开发的 你绝对打不开的桌面应用
